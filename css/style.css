@@ -79,6 +79,17 @@ html {
   text-size-adjust: none;
 }
 
+ (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* 「本文へスキップ」で移動したとき、固定ヘッダーに隠れないようにする */
+#main-content {
+  scroll-margin-top: 4.75rem;
+}
+
 body {
   font-family: var(--font-body);
   background-color: var(--color-kami-100);
@@ -455,7 +466,9 @@ header.is-scrolled {
   transform: translateY(-10px);
   pointer-events: none;
   overflow-y: auto;
-  transition: opacity 280ms ease, transform 280ms ease;
+  overscroll-behavior: contain;
+  visibility: hidden;
+  transition: opacity 280ms ease, transform 280ms ease, visibility 0s linear 280ms;
   padding-top: env(safe-area-inset-top);
   padding-bottom: env(safe-area-inset-bottom);
   padding-left: env(safe-area-inset-left);
@@ -465,6 +478,12 @@ header.is-scrolled {
   opacity: 1;
   transform: translateY(0);
   pointer-events: auto;
+  visibility: visible;
+  transition-delay: 0s;
+}
+/* メニューを開いている間は、背後のページをスクロールさせない */
+body:has(.mobile-menu-panel.is-open) {
+  overflow: hidden;
 }
 @media (prefers-reduced-motion: reduce) {
   .mobile-menu-panel {
@@ -554,7 +573,7 @@ header.is-scrolled {
   gap: 0.4rem;
   padding: 0.65rem 1.25rem;
   border-radius: 0.75rem;
-  background-color: var(--color-taiyo-500);
+  background-color: var(--color-taiyo-700);
   color: #fff;
   font-family: var(--font-display);
   font-weight: 700;
@@ -565,7 +584,7 @@ header.is-scrolled {
 }
 .top-nav-cta:hover,
 .top-nav-cta:focus-visible {
-  background-color: var(--color-taiyo-600);
+  background-color: var(--color-taiyo-800);
   color: #fff;
 }
 
@@ -578,4 +597,101 @@ header.is-scrolled {
 }
 #sticky-contact-bar.is-hidden {
   transform: translateY(150%);
+}
+
+/* ---------- ページ内もくじ（トップページ右端） ---------- */
+.page-toc {
+  position: fixed;
+  right: max(0px, env(safe-area-inset-right));
+  top: 50%;
+  z-index: 30;
+  transform: translateY(-50%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 250ms ease, visibility 0s linear 250ms;
+}
+.page-toc.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+.page-toc a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding-right: 0.25rem;
+  touch-action: manipulation;
+}
+.page-toc a::after {
+  content: "";
+  flex-shrink: 0;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background-color: var(--color-sora-300);
+  box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.9);
+}
+.page-toc a[aria-current]::after {
+  height: 1.1rem;
+  background-color: var(--color-sora-700);
+}
+.page-toc a span {
+  position: absolute;
+  right: 100%;
+  white-space: nowrap;
+  border: 1px solid var(--color-sora-200);
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 0.2rem 0.6rem;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-sora-800);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+.page-toc.is-scrolling a[aria-current] span,
+.page-toc a:focus-visible span {
+  opacity: 1;
+}
+
+/* 左右の余白が広い画面では、全項目の名前を薄く表示する */
+@media (min-width: 1280px) {
+  .page-toc {
+    right: 0.5rem;
+    border: 1px solid var(--color-sora-200);
+    border-radius: 1rem;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 0.5rem 0.4rem;
+  }
+  .page-toc a {
+    width: auto;
+    gap: 0.5rem;
+  }
+  .page-toc a span {
+    position: static;
+    border: 0;
+    background: none;
+    padding: 0;
+    font-size: 0.7rem;
+    color: var(--color-ink-600);
+    opacity: 0.75;
+    pointer-events: auto;
+    white-space: nowrap;
+  }
+  .page-toc a:hover span,
+  .page-toc a[aria-current] span {
+    color: var(--color-sora-800);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-toc,
+  .page-toc a span {
+    transition: none;
+  }
 }

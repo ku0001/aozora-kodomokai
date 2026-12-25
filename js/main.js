@@ -49,11 +49,13 @@ document.addEventListener("DOMContentLoaded", () => {
       menuToggle.classList.remove("is-open");
       menuPanel.classList.remove("is-open");
       menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "メニューを開く");
     };
     const toggleMenu = () => {
       const isOpen = menuToggle.classList.toggle("is-open");
       menuPanel.classList.toggle("is-open", isOpen);
       menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "メニューを閉じる" : "メニューを開く");
     };
 
     menuToggle.addEventListener("click", toggleMenu);
@@ -69,7 +71,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeMenu();
+      if (event.key !== "Escape" || !menuToggle.classList.contains("is-open")) return;
+      closeMenu();
+      menuToggle.focus();
     });
   }
 
@@ -116,6 +120,41 @@ document.addEventListener("DOMContentLoaded", () => {
       window.addEventListener("resize", positionSunArc);
     }
     window.addEventListener("load", positionSunArc);
+  }
+
+  // ページ内もくじ：今見ている場所を示す（トップページのみ）
+  const toc = document.querySelector("[data-page-toc]");
+  if (toc) {
+    const links = [...toc.querySelectorAll("a")];
+    const sections = links.map((link) => document.querySelector(link.getAttribute("href")));
+    let hideLabelTimer;
+    const updateToc = () => {
+      const line = window.innerHeight * 0.4;
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      let current = 0;
+      sections.forEach((section, i) => {
+        if (section.getBoundingClientRect().top <= line) current = i;
+      });
+      if (atBottom) current = sections.length - 1;
+      links.forEach((link, i) => {
+        if (i === current) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+      // 最初の写真を見ている間は隠す
+      toc.classList.toggle("is-visible", sections[0].getBoundingClientRect().top < window.innerHeight * 0.6);
+    };
+    updateToc();
+    window.addEventListener(
+      "scroll",
+      () => {
+        updateToc();
+        toc.classList.add("is-scrolling");
+        clearTimeout(hideLabelTimer);
+        hideLabelTimer = setTimeout(() => toc.classList.remove("is-scrolling"), 1200);
+      },
+      { passive: true }
+    );
+    window.addEventListener("resize", updateToc);
   }
 
   // 常時表示のお問い合わせバー：お問い合わせセクション/ページが見えている間は隠す

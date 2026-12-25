@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f2f8fb">
 <link rel="icon" href="assets/logo/logo.jpg" type="image/jpeg">
 <meta property="og:site_name" content="青空子ども会Ⅱ">
 <title>学生メンバー紹介 | 青空子ども会Ⅱ</title>
-<meta name="description" content="青空子ども会Ⅱで活動する学生メンバーをご紹介します。どんなお兄さん・お姉さんが子どもたちと遊んでくれるのか、雰囲気が伝わればうれしいです。">
+<meta name="description" content="青空子ども会Ⅱの幹部の役割と、活動している学生の雰囲気をご紹介します。早稲田大学と日本女子大学の学生が子どもたちと活動しています。">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,7 +41,7 @@
   };
 </script>
 
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 
 <body class="min-h-screen flex flex-col bg-kami-100 font-body text-ink-800 antialiased">
@@ -52,10 +53,10 @@
 
     <a href="index.html" class="flex items-center gap-3 shrink-0 group">
       <span data-logo-mark class="flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center overflow-hidden rounded-full ring-2 ring-white shadow-paper">
-        <img src="assets/logo/logo.jpg" alt="青空子ども会Ⅱ" class="h-full w-full object-cover">
+        <img src="assets/logo/logo.jpg" alt="青空子ども会Ⅱ" width="400" height="400" class="h-full w-full object-cover">
       </span>
       <span class="leading-tight">
-        <span class="block font-display font-bold text-lg sm:text-xl text-ink-900">青空子ども会Ⅱ</span>
+        <span translate="no" class="block font-display font-bold text-lg sm:text-xl text-ink-900">青空子ども会Ⅱ</span>
         <span class="hidden sm:block text-xs text-ink-600">早稲田大学・日本女子大学 両大学公認サークル</span>
       </span>
     </a>
@@ -143,41 +144,139 @@
   <section class="bg-gradient-to-b from-sora-50 to-kami-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-10 sm:pb-14 text-center">
       <p class="section-tag justify-center">メンバー紹介</p>
-      <h1 class="mt-4 font-display font-bold text-2xl sm:text-3xl text-ink-900 text-balance">一緒に遊ぶ<br>お兄さん・お姉さんたち</h1>
+      <h1 class="mt-4 font-display font-bold text-2xl sm:text-3xl text-ink-900 text-balance">こんな学生が<br class="sm:hidden">活動しています</h1>
       <p class="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-ink-700 leading-relaxed text-pretty">
-        「どんなお兄さん・お姉さんがいるの？」という声にお応えして、活動する学生の一部をご紹介します。
+        どんな学生が、どんな役割で<br class="sm:hidden">活動しているのかをご紹介します。
       </p>
     </div>
   </section>
 
   <section>
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
-
-      <!--
-        [コンテンツ差込予定] 本人の許可を得た実際のメンバー写真・プロフィールが
-        届き次第、下の「準備中」表示を削除し、コメントアウトされたカードテンプレートを
-        メンバー人数分コピーして使用してください（img src / 名前 / 所属 / 得意な遊び / コメントを差し替え）。
-        推奨画像: assets/photos/members/member-01.jpg など（正方形、顔がはっきり分かるもの）
-      -->
-      <div class="rounded-xl border border-dashed border-kami-400 bg-white p-10 text-center max-w-xl mx-auto">
-        <p class="font-display font-bold text-ink-900">メンバー紹介は準備中です</p>
-        <p class="mt-2 text-sm text-ink-600">近日中に、実際に活動する学生スタッフをご紹介します。</p>
-      </div>
-
-      <!--
-      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
-        <div class="rounded-xl bg-white border border-kami-300 shadow-paper p-6 text-center flex flex-col items-center">
-          <img src="assets/photos/members/member-01.jpg" alt="（本人名）さんの写真" class="h-24 w-24 rounded-full object-cover ring-4 ring-white shadow-paper">
-          <p class="mt-4 font-display font-bold text-lg text-ink-900">（名前）</p>
-          <p class="mt-1 text-xs text-ink-600">（所属大学・学部）</p>
-          <p class="mt-3 inline-flex items-center gap-1.5 rounded-full bg-sora-100 px-3 py-1 text-xs font-bold text-sora-700">得意な遊び：（内容）</p>
-          <p class="mt-4 pt-3 border-t border-kami-200 text-left text-xs sm:text-sm text-ink-700 leading-relaxed text-pretty italic">（一言コメント）</p>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-10 pb-16 sm:pb-20">
+      <div class="reveal relative max-w-2xl mx-auto rounded-2xl border-2 border-sora-300 bg-white px-5 pt-12 pb-8 sm:px-10 sm:pb-10 text-center shadow-[6px_6px_0_0_#9ccadf]">
+        <h2 class="section-tag absolute left-1/2 -top-6 -translate-x-1/2 whitespace-nowrap">幹事長より</h2>
+        <p class="font-display font-bold text-lg sm:text-2xl text-ink-900 leading-relaxed">
+          <span class="underline decoration-4 decoration-sora-300 underline-offset-8">「また行きたい！」</span><br class="sm:hidden">と思える時間を
+        </p>
+        <div class="mt-6 space-y-4 text-sm sm:text-base text-ink-700 leading-relaxed text-pretty">
+          <p>こんにちは、<br class="sm:hidden">青空子ども会Ⅱの幹事長です。</p>
+          <p>私たちが大切にしているのは、<br class="sm:hidden">子どもたちが「また行きたい！」と<br class="sm:hidden">思える時間をつくることです。</p>
+          <p>思いきり走って、笑って、<br class="sm:hidden">ときには新しいことに挑戦する。<br class="sm:hidden">その一つひとつを、<br class="sm:hidden">学生も本気で一緒に楽しんでいます。</p>
+          <p>大切なお子さまを<br class="sm:hidden">お預かりする責任を忘れず、<br class="sm:hidden">安全に気を配りながら活動しています。</p>
+          <p>はじめは緊張するお子さまも、<br class="sm:hidden">自分のペースで大丈夫です。<br class="sm:hidden">ぜひ一度、遊びに来てください。</p>
         </div>
       </div>
-      -->
+    </div>
+  </section>
+
+  <section class="border-y border-sora-200 bg-sora-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="reveal text-center">
+        <h2 class="section-tag justify-center">幹部の役割</h2>
+        <p class="mt-4 text-sm sm:text-base text-ink-700 leading-relaxed">学生が役割を分担して<br class="sm:hidden">サークルを運営しています。</p>
+      </div>
+
+      <div class="mt-10 max-w-2xl mx-auto md:max-w-none md:grid md:grid-cols-[3fr_2fr] md:gap-10 md:items-center">
+        <div class="reveal md:order-2 px-2">
+          <figure class="photo-pin tilt-right block rounded-lg bg-white p-3 shadow-paper-xl">
+            <img src="assets/photos/members/meeting.jpg" alt="教室で輪になって話し合う学生たち" width="1400" height="1117" loading="lazy" class="photo-tone w-full h-auto rounded">
+            <figcaption class="pt-3 pb-1 text-center font-caption font-bold text-sm text-ink-700">幹部会議の様子</figcaption>
+          </figure>
+        </div>
+
+        <dl class="mt-10 md:mt-0 space-y-5">
+          <div class="reveal rounded-2xl border-2 border-sora-300 bg-white p-5 shadow-[4px_4px_0_0_#9ccadf]">
+            <dt class="flex items-center gap-3 font-display font-bold text-lg text-ink-900">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sora-500 text-white">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528"/></svg>
+              </span>
+              幹事長
+            </dt>
+            <dd class="mt-3 text-sm text-ink-700 leading-relaxed text-pretty">サークル全体のまとめ役です。<br class="sm:hidden">大学への申請や<br class="sm:hidden">総会の運営を担当します。</dd>
+          </div>
+          <div class="reveal rounded-2xl border-2 border-sora-300 bg-white p-5 shadow-[4px_4px_0_0_#9ccadf]">
+            <dt class="flex items-center gap-3 font-display font-bold text-lg text-ink-900">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sora-500 text-white">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h8"/><path d="M8 17h8"/></svg>
+              </span>
+              目白長
+            </dt>
+            <dd class="mt-3 text-sm text-ink-700 leading-relaxed text-pretty">大学や顧問の先生との連絡、<br class="sm:hidden">書類の提出を担当します。</dd>
+          </div>
+          <div class="reveal rounded-2xl border-2 border-sora-300 bg-white p-5 shadow-[4px_4px_0_0_#9ccadf]">
+            <dt class="flex flex-wrap items-center gap-3 font-display font-bold text-lg text-ink-900">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sora-500 text-white">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 3l9 6.5"/><path d="M5 10v10a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V10"/></svg>
+              </span>
+              家訪長
+              <span class="rounded-full bg-sora-100 px-3 py-1 text-xs font-bold text-sora-700">ご家庭との窓口</span>
+            </dt>
+            <dd class="mt-3 text-sm text-ink-700 leading-relaxed text-pretty">参加の確認や、<br class="sm:hidden">帰りの担当の割り振り、<br class="sm:hidden">保護者の方との<br class="sm:hidden">メール連絡を行います。</dd>
+          </div>
+          <div class="reveal rounded-2xl border-2 border-sora-300 bg-white p-5 shadow-[4px_4px_0_0_#9ccadf]">
+            <dt class="flex items-center gap-3 font-display font-bold text-lg text-ink-900">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sora-500 text-white">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9.5V21m0-11.5L6 3m6 6.5L18 3"/><path d="M6 15h12"/><path d="M6 11h12"/></svg>
+              </span>
+              会計
+            </dt>
+            <dd class="mt-3 text-sm text-ink-700 leading-relaxed text-pretty">会費やイベントの費用を管理し、<br class="sm:hidden">大学への補助金の申請を行います。</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20 text-center">
+      <div class="reveal">
+        <h2 class="section-tag justify-center">どんな学生がいるの？</h2>
+        <img src="assets/illustrations/about-friends.svg" alt="" aria-hidden="true" width="723" height="481" loading="lazy" class="mx-auto mt-8 w-full h-auto max-w-xs">
+      </div>
+
+      <ul class="mt-10 grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
+        <li class="reveal">
+          <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-sora-100 text-sora-700">
+            <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2.7 9 2.7 12 0v-5"/></svg>
+          </span>
+          <p class="mt-3 text-sm text-ink-700 leading-relaxed">早稲田大学と<br>日本女子大学の<br>学生が活動しています。</p>
+        </li>
+        <li class="reveal">
+          <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-sora-100 text-sora-700">
+            <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20 19a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-4a5 5 0 0 0-4 2 5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+          </span>
+          <p class="mt-3 text-sm text-ink-700 leading-relaxed">児童学科や教育学科で<br>学んでいる学生も多く、<br>ほかの学部の学生もいます。</p>
+        </li>
+        <li class="reveal">
+          <span class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-sora-500 text-white">
+            <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5.3 5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>
+          </span>
+          <p class="mt-3 text-sm font-bold text-ink-900 leading-relaxed">共通しているのは<br>みんな子どもが<br>好きなことです。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="border-t border-sora-200 bg-sora-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div class="reveal max-w-2xl mx-auto rounded-2xl border-2 border-dashed border-sora-300 bg-white p-6 sm:p-8 text-center">
+        <h2 class="font-display font-bold text-base sm:text-lg text-ink-900">イベントも学生が企画しています</h2>
+        <p class="mt-3 text-xs sm:text-sm text-ink-700 leading-relaxed text-pretty">1つのイベントにつき6〜7人ほどで<br class="sm:hidden">実行委員会をつくり、<br class="sm:hidden">自分たちで企画・準備から<br class="sm:hidden">当日の運営まで行っています。</p>
+        <ul class="mt-4 flex flex-wrap justify-center gap-2 text-xs font-bold text-sora-800">
+          <li class="rounded-full bg-sora-100 px-3 py-1">春のハイキング</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">七夕</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">夏のキャンプ</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">目白祭</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">ハロウィン</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">秋のハイキング</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">クリスマス会</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">節分</li>
+          <li class="rounded-full bg-sora-100 px-3 py-1">冬のファイティング</li>
+        </ul>
+      </div>
 
       <div data-hide-sticky-bar class="mt-12 text-center">
-        <a href="contact.html" class="inline-flex items-center justify-center gap-2 rounded-xl bg-taiyo-500 hover:bg-taiyo-600 active:bg-taiyo-700 text-white font-bold text-sm px-6 py-3 shadow-paper-xl transition-colors duration-200">
+        <a href="contact.html" class="inline-flex items-center justify-center gap-2 rounded-xl bg-taiyo-700 hover:bg-taiyo-800 active:bg-taiyo-900 text-white font-bold text-sm px-6 py-3 shadow-paper-xl transition-colors duration-200">
           体験・見学のお申し込みはこちら
           <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
@@ -190,9 +289,9 @@
   <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-10 sm:pt-12 pb-10 sm:pb-12 flex flex-col items-center gap-4 text-center">
     <a href="index.html" class="flex items-center gap-2.5">
       <span class="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full">
-        <img src="assets/logo/logo.jpg" alt="青空子ども会Ⅱ" class="h-full w-full object-cover">
+        <img src="assets/logo/logo.jpg" alt="青空子ども会Ⅱ" width="400" height="400" class="h-full w-full object-cover">
       </span>
-      <span class="font-display font-bold text-white">青空子ども会Ⅱ</span>
+      <span translate="no" class="font-display font-bold text-white">青空子ども会Ⅱ</span>
     </a>
     <p class="text-xs sm:text-sm text-sora-200">早稲田大学・日本女子大学<br>大学公認ボランティアサークル</p>
     <nav aria-label="フッターメニュー" class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-bold text-sora-100">
@@ -216,12 +315,12 @@
 </footer>
 
 <div id="sticky-contact-bar" class="lg:hidden z-40 transition-transform duration-300">
-  <a href="contact.html" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-taiyo-500 hover:bg-taiyo-600 active:bg-taiyo-700 text-white font-bold text-sm h-12 px-5 shadow-paper-xl transition-colors duration-200">
+  <a href="contact.html" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-taiyo-700 hover:bg-taiyo-800 active:bg-taiyo-900 text-white font-bold text-sm h-12 px-5 shadow-paper-xl transition-colors duration-200">
     お問い合わせ
     <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
   </a>
 </div>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>
