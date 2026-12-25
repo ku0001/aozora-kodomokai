@@ -168,7 +168,13 @@
           </div>
 
           <div class="mb-5">
-            <label for="child-grade" class="block mb-1.5 text-sm font-bold text-ink-800">お子様の学年 <span class="text-taiyo-600">必須</span></label>
+            <label for="child-name" class="block mb-1.5 text-sm font-bold text-ink-800">お子様の氏名 <span class="text-taiyo-600">必須</span></label>
+            <input type="text" id="child-name" name="child-name" required placeholder="山田 太郎"
+                   class="w-full h-14 rounded-lg border-2 border-kami-300 bg-kami-50 px-4 text-base text-ink-900 placeholder:text-ink-100 focus:border-sora-400 focus:bg-white outline-none transition-colors duration-200">
+          </div>
+
+          <div class="mb-5">
+            <label for="child-grade"class="block mb-1.5 text-sm font-bold text-ink-800">お子様の学年 <span class="text-taiyo-600">必須</span></label>
             <select id="child-grade" name="child-grade" required
                     class="w-full h-14 rounded-lg border-2 border-kami-300 bg-kami-50 px-4 text-base text-ink-900 focus:border-sora-400 focus:bg-white outline-none transition-colors duration-200 appearance-none bg-no-repeat"
                     style="background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23756b5a%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M6 9l6 6 6-6%22/></svg>'); background-position:right 1rem center; background-size:1.25rem;">
@@ -194,12 +200,6 @@
             <label for="tel" class="block mb-1.5 text-sm font-bold text-ink-800">電話番号 <span class="text-taiyo-600">必須</span></label>
             <input type="tel" id="tel" name="tel" required autocomplete="tel" inputmode="tel" placeholder="090-1234-5678"
                    class="w-full h-14 rounded-lg border-2 border-kami-300 bg-kami-50 px-4 text-base text-ink-900 placeholder:text-ink-100 focus:border-sora-400 focus:bg-white outline-none transition-colors duration-200">
-          </div>
-
-          <div class="mb-5">
-            <label for="preferred-date" class="block mb-1.5 text-sm font-bold text-ink-800">希望参加日（第一希望）</label>
-            <input type="date" id="preferred-date" name="preferred-date"
-                   class="w-full h-14 rounded-lg border-2 border-kami-300 bg-kami-50 px-4 text-base text-ink-900 focus:border-sora-400 focus:bg-white outline-none transition-colors duration-200">
           </div>
 
           <div class="mb-7">

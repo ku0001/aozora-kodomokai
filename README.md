@@ -86,10 +86,10 @@ function doPost(e) {
   var subject = '【青空子ども会Ⅱ】お問い合わせ・体験申し込み（' + params['parent-name'] + '様）';
   var body =
     '保護者氏名: ' + params['parent-name'] + '\n' +
+    'お子様の氏名: ' + (params['child-name'] || '未入力') + '\n' +
     'お子様の学年: ' + params['child-grade'] + '\n' +
     'メールアドレス: ' + params['email'] + '\n' +
     '電話番号: ' + params['tel'] + '\n' +
-    '希望参加日: ' + (params['preferred-date'] || '未入力') + '\n' +
     'ご質問など: ' + (params['message'] || 'なし');
 
   MailApp.sendEmail({
