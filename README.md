@@ -67,6 +67,8 @@ Node.jsやビルドツールは使用していません。HTML/CSS/JSをその�
 指定したメールアドレスに内容を送信する仕組みです。
 
 > **現状:** セットアップ済みで、`js/contact-form.js` の `GAS_ENDPOINT` に Web App URL が設定されています。
+> Apps Script はサークル用の Google アカウントで管理しています（差出人はそのアカウントになります）。
+> アカウントのログイン情報も引き継いでください。
 > 送信先メールアドレスを変えるときは、下の「幹事長交代時の引き継ぎ」だけで足ります。
 
 ### セットアップ手順（最初の1回だけ。実施済み）
@@ -92,6 +94,7 @@ function doPost(e) {
 
   MailApp.sendEmail({
     to: toAddress,
+    name: '青空子ども会Ⅱ お問い合わせフォーム',
     subject: subject,
     body: body,
     replyTo: params['email']
